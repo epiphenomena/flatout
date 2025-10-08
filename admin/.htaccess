@@ -1,0 +1,5 @@
+# Protect admin section with BasicAuth
+AuthType Basic
+AuthName "Admin Area"
+AuthUserFile /home/unveiled/gh/flatout/.htpasswd
+Require valid-user

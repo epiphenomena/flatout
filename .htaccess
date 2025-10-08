@@ -1,0 +1,12 @@
+# Protect the /data directory from direct access
+<Directory "/home/unveiled/gh/flatout/data">
+    Require all denied
+</Directory>
+
+# Protect admin section with BasicAuth
+<Directory "/home/unveiled/gh/flatout/admin">
+    AuthType Basic
+    AuthName "Restricted Area"
+    AuthUserFile /home/unveiled/gh/flatout/.htpasswd
+    Require valid-user
+</Directory>

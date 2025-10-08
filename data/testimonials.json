@@ -1,0 +1,16 @@
+[
+    {
+        "id": "2",
+        "text": "The custom cabinets ArtisanCraft created for our kitchen completely transformed the space. The quality is exceptional and the attention to detail is remarkable.",
+        "author": "Sarah Johnson",
+        "role": "Homeowner",
+        "image": "https:\/\/randomuser.me\/api\/portraits\/women\/65.jpg"
+    },
+    {
+        "id": "1",
+        "text": "We needed custom displays for our retail store and ArtisanCraft delivered beyond our expectations. The displays are both functional and beautiful.",
+        "author": "Michael Chen",
+        "role": "Boutique Owner",
+        "image": "https:\/\/randomuser.me\/api\/portraits\/men\/32.jpg"
+    }
+]
