@@ -17,18 +17,11 @@ end
 desc 'Start the development server'
 task :serve do
   port = ENV['PORT'] || 8000
-  router_file = File.exist?('router.php') ? 'router.php' : nil
-  
   puts "Starting development server on http://localhost:#{port}"
   puts 'Press Ctrl+C to stop the server'
   
-  # Start PHP built-in server with router if it exists
-  if router_file
-    puts "Using router file: #{router_file}"
-    system("php", "-S", "localhost:#{port}", router_file)
-  else
-    system("php", "-S", "localhost:#{port}", "-t", ".")
-  end
+  # Start PHP built-in server
+  system("php", "-S", "localhost:#{port}", "-t", ".")
 end
 
 # Publish the site (stub - implement based on your deployment method)
