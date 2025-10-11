@@ -19,7 +19,7 @@ task :serve do
   port = ENV['PORT'] || 8000
   puts "Starting development server on http://localhost:#{port}"
   puts 'Press Ctrl+C to stop the server'
-  
+
   # Start PHP built-in server
   system("php", "-S", "localhost:#{port}", "-t", ".")
 end
@@ -31,6 +31,7 @@ task :publish do
   # This is a stub - implement your deployment method here
   # Example: rsync, git push, FTP, etc.
   # You might want to add configuration for server details
+  puts 'Insert rsync command here'
   puts 'Site published successfully!'
 end
 
@@ -38,16 +39,16 @@ end
 desc 'Run the test suite'
 task :test do
   puts 'Running tests...'
-  
+
   # Look for test files
   test_files = Dir.glob('tests/**/*.php') + Dir.glob('test/**/*.php') + Dir.glob('*_test.php') + Dir.glob('**/*_test.php')
-  
+
   if test_files.empty?
     puts 'No test files found'
     puts 'To run tests, create PHP files with test logic'
     exit 0
   end
-  
+
   # Run each test file
   test_files.each do |test_file|
     puts "Running #{test_file}..."
@@ -57,6 +58,6 @@ task :test do
       exit 1
     end
   end
-  
+
   puts 'All tests passed!'
 end
