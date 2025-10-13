@@ -21,7 +21,7 @@ task :serve do
   puts 'Press Ctrl+C to stop the server'
 
   # Start PHP built-in server
-  system("php", "-S", "localhost:#{port}", "-t", ".")
+  system("php", "-S", "localhost:#{port}", "-t", "./public/")
 end
 
 # Publish the site (stub - implement based on your deployment method)

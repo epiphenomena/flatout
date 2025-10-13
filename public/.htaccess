@@ -1,12 +1,14 @@
+Options -Indexes
+
 # Protect the /data directory from direct access
-<Directory "/home/unveiled/gh/flatout/data">
+<LocationMatch "^/data(/.*)?$">
     Require all denied
-</Directory>
+</LocationMatch>
 
 # Protect admin section with BasicAuth
-<Directory "/home/unveiled/gh/flatout/admin">
+<LocationMatch "^/admin(/.*)?$">
     AuthType Basic
     AuthName "Restricted Area"
-    AuthUserFile /home/unveiled/gh/flatout/.htpasswd
+    AuthUserFile .htpasswd
     Require valid-user
-</Directory>
+</LocationMatch>
