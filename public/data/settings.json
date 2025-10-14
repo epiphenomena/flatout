@@ -3,5 +3,6 @@
     "site-description": "Updated test description for testing purposes.",
     "contact-email": "updated@example.com",
     "phone-number": "(555) 555-5555",
-    "street-address": "456 Updated Street, New City, ST 54321"
+    "street-address": "456 Updated Street, New City, ST 54321",
+    "social-media-card": "/media/social-card-image.jpg"
 }
