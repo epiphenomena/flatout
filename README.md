@@ -38,7 +38,7 @@ As an example:
 
 ## Project Structure
 
-- /: The whole directory to be uploaded to web server
+- /public/: The whole directory to be uploaded to web server
   - /data: Directory, protected from being served with htaccess containing the data files that are edited by the admin ui and used by the build script to produce the public site
     - *.json, *.md: data files that can be edited / replaced (via upload of new media files) via the admin ui
   - /media: Directory, public, contains multimedia files that are accessible via the public pages and that can potentially be edited / replaced (via upload of new media files) via the admin ui
@@ -46,19 +46,15 @@ As an example:
     - /admin/index.php -  root page for the admin ui. Functionality described further below.
     - /admin/data-item-label/index.php - html form for editing a particular data file in /data
   - .htaccess: contains rules implementing above access restrictions
-  - /site: directory containing resources for use in the admin ui, like css, js and common template elements
-    - /site/css: CSS files for the public site and admin interface
-    - /site/js: JavaScript files for the public site and admin interface
-    - /site/templates: PHP template files for the public site
-    - /site/core: Core PHP files for the site functionality
-  - /core: Directory containing the central workproduct of flatout, which is the modular components that will make it easy to clone the project and customize the admin ui and public site design for each new website.
-    - template.php: Implements the templating system
-    - Parsedown.php: implements a markdown parser -- `include('Parsedown.php'); $file = file_get_contents('FILE.md'); $Parsedown = new Parsedown(); echo $Parsedown->text($file);`
+  - Parsedown.php: implements a markdown parser -- `include('Parsedown.php'); $file = file_get_contents('FILE.md'); $Parsedown = new Parsedown(); echo $Parsedown->text($file);`
   - index.php: the public site home page
-  - Rakefile: Build automation file with serve, test and publish tasks
-  - /tests: Directory containing test files
+- Rakefile: Build automation file with serve, test and publish tasks
+- /tests: Directory containing test files
 
 ### The admin ui:
+
+- The @admin/header.php that is included at the top of each admin page includes the submit button for the main form, so you don't need to have submit buttons in index.php
+
 
 - every page should have a header with links to the admin home page and to the site
 - Should be simple clean and modern, basic, easy to use

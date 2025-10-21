@@ -91,7 +91,7 @@ include '../header.php';
                 <?php if (!empty($settings['social-media-card'])): ?>
                     <div class="image-preview">
                         <p>Current image:</p>
-                        <img src="<?php echo $settings['social-media-card']; ?>" alt="Current social media card" class="social-card-preview" style="max-width: 300px; max-height: 200px;">
+                        <img src="/media/<?php echo $settings['social-media-card']; ?>" alt="Current social media card" class="social-card-preview" style="max-width: 300px; max-height: 200px;">
                         <div>
                             <button type="submit" name="remove-social-image" value="1" class="btn btn-danger btn-sm"
                                 onclick="return confirm('Are you sure you want to remove this image?')">Remove Image</button>
